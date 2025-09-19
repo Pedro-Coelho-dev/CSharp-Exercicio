@@ -1,0 +1,14 @@
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\bin\Debug\net8.0\CSharp-Exercicio.exe
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\bin\Debug\net8.0\CSharp-Exercicio.deps.json
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\bin\Debug\net8.0\CSharp-Exercicio.runtimeconfig.json
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\bin\Debug\net8.0\CSharp-Exercicio.dll
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\bin\Debug\net8.0\CSharp-Exercicio.pdb
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\obj\Debug\net8.0\CSharp-Exercicio.GeneratedMSBuildEditorConfig.editorconfig
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\obj\Debug\net8.0\CSharp-Exercicio.AssemblyInfoInputs.cache
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\obj\Debug\net8.0\CSharp-Exercicio.AssemblyInfo.cs
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\obj\Debug\net8.0\CSharp-Exercicio.csproj.CoreCompileInputs.cache
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\obj\Debug\net8.0\CSharp-Exercicio.dll
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\obj\Debug\net8.0\refint\CSharp-Exercicio.dll
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\obj\Debug\net8.0\CSharp-Exercicio.pdb
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\obj\Debug\net8.0\CSharp-Exercicio.genruntimeconfig.cache
+C:\temp\projetos\CSharp-Exercicio\CSharp-Exercicio\obj\Debug\net8.0\ref\CSharp-Exercicio.dll
